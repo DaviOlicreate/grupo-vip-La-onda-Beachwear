@@ -10,6 +10,10 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --color-laonda-brown: #8E6954;
+  --color-laonda-sand: #E8DCC4;
+  --color-laonda-navy: #1A2E44;
+  --color-laonda-wine: #721A27;
 }
 
 @media (prefers-color-scheme: dark) {
